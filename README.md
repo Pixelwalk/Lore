@@ -1,6 +1,8 @@
 # Lore
 
 A lightweight, native **GTK4 / Libadwaita** local AI launcher and voice utility for Linux Wayland desktops.
+<img width="1078" height="894" alt="image" src="https://github.com/user-attachments/assets/becf733e-b6f1-49a7-9977-49be59e0a78f" />
+<img width="1078" height="1038" alt="image" src="https://github.com/user-attachments/assets/f9ef6350-bfbc-41ed-89a9-217403b47da1" />
 
 ## Features
 
