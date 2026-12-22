@@ -1,0 +1,287 @@
+/* Lore — Native GTK4 / Libadwaita theme (frosted & solid, light & dark) */
+
+/* Keep Wayland window surface fully transparent so no square frame shows behind rounded corners */
+window.lore-overlay,
+window.lore-overlay.background,
+window.lore-overlay.csd,
+window.lore-overlay:backdrop,
+window.lore-overlay.background:backdrop,
+window.lore-overlay.csd:backdrop {
+  background: none;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  min-height: 0;
+}
+
+.lore-shell {
+  border-radius: 16px;
+}
+
+/* Light Mode — surface variants */
+window.lore-overlay.lore-light.lore-frosted .lore-shell {
+  background-color: rgba(242, 242, 242, 0.78);
+  color: #1a1a1a;
+  border: 1px solid rgba(26, 26, 26, 0.14);
+}
+
+window.lore-overlay.lore-light.lore-solid .lore-shell {
+  background-color: #f2f2f2;
+  color: #1a1a1a;
+  border: 1px solid rgba(26, 26, 26, 0.14);
+}
+
+window.lore-overlay.lore-light .lore-bar {
+  background: transparent;
+}
+
+window.lore-overlay.lore-light .lore-entry {
+  background: transparent;
+  color: #1a1a1a;
+  caret-color: #eab308;
+  border: 1.5px solid transparent;
+  border-radius: 10px;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-light .lore-entry:focus,
+window.lore-overlay.lore-light .lore-entry:focus-within,
+window.lore-overlay.lore-light .lore-entry:focus-visible {
+  background-color: rgba(255, 255, 255, 0.4);
+  border: 1.5px solid #eab308;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-light .lore-entry placeholder {
+  color: rgba(26, 26, 26, 0.5);
+}
+
+window.lore-overlay.lore-light .lore-icon-btn {
+  color: rgba(26, 26, 26, 0.78);
+  background-color: rgba(230, 230, 230, 0.85);
+  border: 1px solid rgba(26, 26, 26, 0.08);
+  border-radius: 10px;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-light .lore-icon-btn:hover {
+  background-color: rgba(214, 214, 214, 0.94);
+}
+
+window.lore-overlay.lore-light .lore-icon-btn:focus-visible {
+  border-color: #eab308;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-light .lore-divider {
+  background-color: rgba(26, 26, 26, 0.1);
+}
+
+window.lore-overlay.lore-light .lore-response-card {
+  background-color: rgba(230, 230, 230, 0.76);
+  border: 1px solid rgba(26, 26, 26, 0.08);
+  border-radius: 12px;
+}
+
+window.lore-overlay.lore-light.lore-solid .lore-response-card {
+  background-color: #e6e6e6;
+}
+
+window.lore-overlay.lore-light .lore-status-label {
+  color: rgba(26, 26, 26, 0.68);
+}
+
+window.lore-overlay.lore-light .lore-source-chip {
+  background-color: rgba(242, 242, 242, 0.88);
+  color: #1a1a1a;
+  border: 1px solid rgba(26, 26, 26, 0.14);
+  border-radius: 999px;
+}
+
+window.lore-overlay.lore-light .lore-source-chip:hover {
+  background-color: #f5c518;
+  border-color: #eab308;
+  color: #1a1a1a;
+}
+
+/* Dark Mode — surface variants */
+window.lore-overlay.lore-dark.lore-frosted .lore-shell {
+  background-color: rgba(26, 26, 26, 0.78);
+  color: #f0f0f0;
+  border: 1px solid rgba(240, 240, 240, 0.14);
+}
+
+window.lore-overlay.lore-dark.lore-solid .lore-shell {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+  border: 1px solid rgba(240, 240, 240, 0.14);
+}
+
+window.lore-overlay.lore-dark .lore-bar {
+  background: transparent;
+}
+
+window.lore-overlay.lore-dark .lore-entry {
+  background: transparent;
+  color: #f0f0f0;
+  caret-color: #f5c518;
+  border: 1.5px solid transparent;
+  border-radius: 10px;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-dark .lore-entry:focus,
+window.lore-overlay.lore-dark .lore-entry:focus-within,
+window.lore-overlay.lore-dark .lore-entry:focus-visible {
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1.5px solid #f5c518;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-dark .lore-entry placeholder {
+  color: rgba(240, 240, 240, 0.48);
+}
+
+window.lore-overlay.lore-dark .lore-icon-btn {
+  color: rgba(240, 240, 240, 0.84);
+  background-color: rgba(42, 42, 42, 0.85);
+  border: 1px solid rgba(240, 240, 240, 0.08);
+  border-radius: 10px;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-dark .lore-icon-btn:hover {
+  background-color: rgba(58, 58, 58, 0.94);
+}
+
+window.lore-overlay.lore-dark .lore-icon-btn:focus-visible {
+  border-color: #f5c518;
+  outline: none;
+  box-shadow: none;
+}
+
+window.lore-overlay.lore-dark .lore-divider {
+  background-color: rgba(240, 240, 240, 0.1);
+}
+
+window.lore-overlay.lore-dark .lore-response-card {
+  background-color: rgba(36, 36, 36, 0.76);
+  border: 1px solid rgba(240, 240, 240, 0.08);
+  border-radius: 12px;
+}
+
+window.lore-overlay.lore-dark.lore-solid .lore-response-card {
+  background-color: #242424;
+}
+
+window.lore-overlay.lore-dark .lore-status-label {
+  color: rgba(240, 240, 240, 0.68);
+}
+
+window.lore-overlay.lore-dark .lore-source-chip {
+  background-color: rgba(26, 26, 26, 0.88);
+  color: #f0f0f0;
+  border: 1px solid rgba(240, 240, 240, 0.16);
+  border-radius: 999px;
+}
+
+window.lore-overlay.lore-dark .lore-source-chip:hover {
+  background-color: #f5c518;
+  border-color: #eab308;
+  color: #1a1a1a;
+}
+
+/* Shared compact layout styling */
+.lore-bar {
+  padding: 6px 8px;
+}
+
+.lore-entry {
+  font-size: 1.02rem;
+  font-weight: 400;
+  min-height: 0;
+  padding: 5px 10px;
+}
+
+.lore-icon-btn {
+  padding: 6px 8px;
+  min-height: 0;
+  min-width: 0;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+@keyframes lore-mic-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(245, 197, 24, 0.65);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(245, 197, 24, 0.0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(245, 197, 24, 0.0);
+  }
+}
+
+window.lore-overlay .lore-icon-btn.recording,
+window.lore-overlay .lore-icon-btn.recording:checked {
+  background-color: #f5c518;
+  border-color: #eab308;
+  color: #1a1a1a;
+  animation: lore-mic-pulse 1.2s ease-out infinite;
+}
+
+.lore-divider {
+  min-height: 1px;
+}
+
+.lore-response-outer {
+  padding: 8px 10px 10px 10px;
+}
+
+.lore-response-card {
+  padding: 10px 12px;
+  min-height: 0;
+}
+
+.lore-status-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.lore-response-text {
+  font-size: 0.94rem;
+  line-height: 1.48;
+}
+
+.lore-source-chip {
+  font-size: 0.76rem;
+  padding: 3px 9px;
+  min-height: 0;
+  min-width: 0;
+  text-decoration: none;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.lore-source-chip > label {
+  text-decoration: none;
+}
+
+/* Settings window accent */
+window.lore-settings .suggested-action,
+window.lore-settings button.lore-accent-btn {
+  background-color: #f5c518;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+window.lore-settings button.lore-accent-btn:hover {
+  background-color: #eab308;
+}

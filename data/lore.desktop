@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Lore
+GenericName=Local AI Launcher
+Comment=Lightweight native local AI launcher and voice utility
+Exec=lore
+Icon=lore
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+Keywords=AI;LLM;Voice;Whisper;Launcher;Search;

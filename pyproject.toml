@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lore-ai"
+version = "0.1.0"
+description = "Lightweight, native GTK4/Libadwaita local AI launcher and voice utility for Linux Wayland."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "numpy>=1.26",
+    "sqlite-vec>=0.1.6",
+    "huggingface_hub>=0.23",
+]
+
+[project.scripts]
+lore = "lore.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lore*"]
